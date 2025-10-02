@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models/gal/ceye024"
+//	"$envmap" "env_cubemap"
+//	"$normalmapalphaenvmapmask" 1
+//	"$envmapmask" "models/Zombie_Fast/fast_zombie_sheet_m"
+//	"$bumpmap" "Models/zombie_fast/fast_zombie_sheet_normal"
+        "$selfillum" 1
+	"$surfaceprop" "flesh"
+}
